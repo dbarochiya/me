@@ -25,12 +25,12 @@ export default class Sidebar extends Component {
             </nav>
             <nav id="colorlib-main-menu">
               <ul>
-                <li><a href="https://www.facebook.com/dhruv.barochia" target="_blank" rel="noopener noreferrer"><i className="icon-facebook2" /></a></li>
-                <li><a href="https://twitter.com/ddbarochiya" target="_blank" rel="noopener noreferrer"><i className="icon-twitter2" /></a></li>
-                <li><a href="https://www.instagram.com/ddbarochiya/" target="_blank" rel="noopener noreferrer"><i className="icon-instagram" /></a></li>
-                <li><a href="https://www.linkedin.com/in/dbarochiya/" target="_blank" rel="noopener noreferrer"><i className="icon-linkedin2" /></a></li>
-                <li><a href="https://github.com/dbarochiya" target="_blank" rel="noopener noreferrer"><i className="icon-github"></i></a></li>
-                <li><a href="https://medium.com/@dhruv.barochia34788" target="_blank" rel="noopener noreferrer"><i className="icon-blogger2"></i></a></li>
+                <li><a href="https://dhruvbarochiya.com/" target="_blank" rel="noopener noreferrer" aria-label="Website"><i className="icon-globe" /></a></li>
+                <li><a href="https://dbarochiya.substack.com/" target="_blank" rel="noopener noreferrer" aria-label="Substack"><i className="icon-book" /></a></li>
+                <li><a href="https://x.com/dhruvbarochiya" target="_blank" rel="noopener noreferrer" aria-label="X"><i className="icon-twitter2" /></a></li>
+                <li><a href="https://www.linkedin.com/in/dbarochiya/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="icon-linkedin2" /></a></li>
+                <li><a href="https://github.com/dbarochiya" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i className="icon-github"></i></a></li>
+                <li><a href="https://medium.com/@dhruvbarochiya" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i className="icon-blogger2"></i></a></li>
               </ul>
             </nav>
             <div className="colorlib-footer">
